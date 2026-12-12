@@ -4,7 +4,7 @@
 
 CivicTech Hackathon · IIITDM Kancheepuram
 
-**Live demo:** https://roadwatch-swart.vercel.app · **Demo video:** _TODO: add to `/demo`_
+**Live demo:** https://roadwatch-swart.vercel.app · 
 
 > ⚠️ All data (departments, projects, complaints, users, road network, closures) is **simulated** for this hackathon demo. Not for real navigation.
 
